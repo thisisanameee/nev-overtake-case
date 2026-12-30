@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="换道超车：中国新能源汽车产业的追赶逻辑与系统优势。六阶段知识图谱，连接技术、产业、市场与制度，并延伸至新时代意义与青年启示。">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="换道超车 · 中国新能源汽车产业案例分析知识图谱">
+<meta property="og:description" content="六阶段知识图谱：从旧赛道之困到边界反思。">
+<meta property="og:type" content="website">
+<title>换道超车 · 中国新能源汽车产业案例分析知识图谱</title>
+<style>
+  :root{
+    --ink:#1b2a23;
+    --ink-2:#304038;
+    --muted:#6e786f;
+    --muted-2:#8d958e;
+    --paper:#f5f0e5;
+    --paper-2:#fbf8f1;
+    --paper-3:#efe7d8;
+    --line:rgba(27,42,35,.13);
+    --line-2:rgba(27,42,35,.07);
+    --red:#b23a2f;
+    --gold:#a57b3a;
+    --serif:"Noto Serif SC","STZhongsong","Songti SC","SimSun",serif;
+    --sans:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;
+    --latin:"Bahnschrift","Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--paper)}
+  body{
+    margin:0;
+    min-height:100vh;
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:14px;
+    background:
+      radial-gradient(1100px 650px at 6% 0%, rgba(178,58,47,.07), transparent 58%),
+      radial-gradient(1000px 620px at 98% 96%, rgba(31,117,102,.08), transparent 60%),
+      var(--paper);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    background-image:radial-gradient(rgba(27,42,35,.10) 0.7px, transparent 0.8px);
+    background-size:18px 18px;
+    opacity:.33;
+    -webkit-mask-image:linear-gradient(to bottom, #000 0%, rgba(0,0,0,.35) 55%, transparent 92%);
+    mask-image:linear-gradient(to bottom, #000 0%, rgba(0,0,0,.35) 55%, transparent 92%);
+  }
+  button{font-family:inherit}
+  .app{
+    position:relative;
+    z-index:1;
+    max-width:1980px;
+    margin:0 auto;
+    min-height:100vh;
+    padding:22px 34px 14px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  /* ---------- header ---------- */
+  .topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:30px;
+    padding-bottom:15px;
+    border-bottom:1px solid var(--line);
+  }
+  .title-block{flex:1;min-width:0}
+  .kicker{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--latin);
+    font-size:10px;
+    letter-spacing:.17em;
+    color:var(--muted);
+    text-transform:uppercase;
+  }
+  .kicker .seal{
+    width:25px;
+    height:25px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--red);
+    color:#fff;
+    font-family:var(--serif);
+    font-size:14px;
+    font-weight:700;
+    border-radius:5px;
+    letter-spacing:0;
+    box-shadow:0 4px 10px rgba(178,58,47,.18);
+    flex:none;
+  }
+  .kicker .sl{width:28px;height:1px;background:var(--red);opacity:.6}
+  .kicker .zh{font-family:var(--sans);font-size:10.5px;letter-spacing:.08em;text-transform:none}
+  h1{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:56px;
+    line-height:1.02;
+    letter-spacing:.025em;
+    margin:9px 0 8px;
+  }
+  .title-row{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:36px;
+  }
+  .title-main{min-width:0}
+  .research-q{
+    flex:0 1 405px;
+    margin-bottom:2px;
+    padding-left:17px;
+    border-left:1px solid var(--line);
+  }
+  .rq-label{
+    font-family:var(--latin);
+    font-size:8.5px;
+    letter-spacing:.16em;
+    color:var(--muted-2);
+  }
+  .research-q p{
+    margin:5px 0 0;
+    font-family:var(--serif);
+    font-size:13.5px;
+    line-height:1.75;
+    color:var(--ink-2);
+    letter-spacing:.01em;
+  }
+  h1 .h1-en{
+    font-family:var(--latin);
+    font-size:11.5px;
+    font-weight:500;
+    letter-spacing:.3em;
+    color:var(--red);
+    margin-left:14px;
+    vertical-align:middle;
+    display:inline-block;
+    transform:translateY(-9px);
+  }
+  .subtitle{
+    margin:0;
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    font-size:13.5px;
+    letter-spacing:.1em;
+    color:var(--ink-2);
+  }
+  .subtitle .dot{color:var(--red);font-weight:700}
+  .subtitle .sub-en{font-family:var(--latin);font-size:9.5px;letter-spacing:.14em;color:var(--muted-2)}
+  .thesis-card{
+    flex:0 0 640px;
+    width:640px;
+    padding:14px 18px 13px;
+    background:rgba(255,252,246,.72);
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:0 16px 40px rgba(27,42,35,.05);
+  }
+  .thesis-label{
+    font-family:var(--latin);
+    font-size:8.5px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:10px;
+  }
+  .formula{display:flex;align-items:stretch;gap:6px}
+  .factor{
+    flex:1;
+    min-width:0;
+    padding:8px 9px 7px;
+    background:rgba(255,255,255,.62);
+    border-left:3px solid var(--accent);
+    border-radius:9px;
+  }
+  .factor b{display:block;font-family:var(--serif);font-size:16px;line-height:1.2;white-space:nowrap}
+  .factor span{display:block;margin-top:4px;font-family:var(--latin);font-size:8px;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+  .op{
+    flex:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:var(--latin);
+    font-size:15px;
+    color:var(--muted-2);
+  }
+  .arrow{
+    flex:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:var(--latin);
+    font-size:17px;
+    color:var(--red);
+    padding:0 2px;
+  }
+  .result{
+    flex:1.08;
+    min-width:0;
+    padding:8px 9px 7px;
+    background:var(--ink);
+    color:#fff;
+    border-radius:9px;
+  }
+  .result b{display:block;font-family:var(--serif);font-size:16px;line-height:1.2;white-space:nowrap}
+  .result span{display:block;margin-top:4px;font-family:var(--latin);font-size:8px;letter-spacing:.12em;color:rgba(255,255,255,.58);white-space:nowrap}
+  .formula-note{
+    margin-top:10px;
+    padding-top:8px;
+    border-top:1px solid var(--line-2);
+    font-size:10.5px;
+    color:var(--muted);
+    letter-spacing:.02em;
+  }
+  /* ---------- workspace ---------- */
+  .workspace{
+    flex:1;
+    min-height:0;
+    display:flex;
+    align-items:stretch;
+    gap:26px;
+  }
+  .graph-pane{
+    flex:1;
+    min-width:0;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  .graph-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    min-height:30px;
+    padding:0 2px;
+    font-size:10.5px;
+    color:var(--muted);
+  }
+  .path-strip{
+    min-width:0;
+    display:flex;
+    align-items:center;
+    gap:2px;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .ps-label{
+    flex:none;
+    margin-right:5px;
+    font-family:var(--latin);
+    font-size:8.5px;
+    letter-spacing:.16em;
+    color:var(--muted-2);
+  }
+  .path-step{
+    flex:none;
+    appearance:none;
+    border:1px solid transparent;
+    background:transparent;
+    color:var(--muted);
+    font-family:var(--sans);
+    font-size:10.5px;
+    line-height:1;
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    padding:5px 7px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:color .18s, background .18s, border-color .18s;
+  }
+  .path-step .pdot{width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.65;flex:none}
+  .path-step .pnum{font-family:var(--latin);font-size:9px;letter-spacing:.04em;color:var(--muted-2)}
+  .path-step:hover{color:var(--ink);background:rgba(255,255,255,.55)}
+  .path-step.active{color:var(--ink);background:#fffdf8;border-color:var(--line);box-shadow:0 3px 9px rgba(27,42,35,.05)}
+  .path-step.active .pdot{opacity:1}
+  .ps-arrow{flex:none;color:var(--muted-2);opacity:.45;font-size:10px;padding:0 1px}
+  .ps-divider{flex:none;width:1px;height:14px;background:rgba(27,42,35,.18);margin:0 4px;align-self:center}
+  .tail-label{color:var(--red);letter-spacing:.15em}
+  .tail-slash{flex:none;color:var(--muted-2);opacity:.55;font-size:9px}
+  .path-step.tail-step{color:var(--ink-2);font-size:10.2px;padding-left:6px;padding-right:6px}
+  .path-step.tail-step .pdot{background:var(--red);opacity:.8}
+  .path-step.tail-step.active{background:#fbf1ed;border-color:rgba(178,58,47,.22);color:var(--red)}
+  .path-step.tail-step.active .pdot{opacity:1}
+  .epilogue-cta{
+    flex:none;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:5px 12px 5px 13px;
+    background:linear-gradient(135deg,#b33a2e,#7b241e);
+    color:#fff7e8;
+    text-decoration:none;
+    border:1px solid rgba(255,247,232,.18);
+    border-radius:11px;
+    box-shadow:0 7px 18px rgba(120,30,20,.20);
+    transition:transform .18s, box-shadow .18s, filter .18s;
+    white-space:nowrap;
+  }
+  .epilogue-cta:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(120,30,20,.28);filter:brightness(1.06);text-decoration:none}
+  .epilogue-cta .ec-copy{display:flex;flex-direction:column;line-height:1.15}
+  .epilogue-cta .ec-title{font-family:var(--serif);font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#fff7e8}
+  .epilogue-cta .ec-sub{font-size:7.8px;letter-spacing:.03em;color:rgba(255,247,232,.68);margin-top:2px}
+  .epilogue-cta .ec-arrow{font-family:var(--latin);font-size:15px;opacity:.92;margin-left:1px}
+  .tools{display:flex;gap:7px;flex:none}
+  .tool-btn{
+    appearance:none;
+    border:1px solid var(--line);
+    background:rgba(255,252,246,.62);
+    color:var(--ink-2);
+    font-size:10px;
+    letter-spacing:.03em;
+    padding:5px 11px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .tool-btn:hover{background:#fffdf8}
+  .tool-btn.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .graph-wrap{
+    flex:1;
+    min-height:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  #graphWrap svg{display:block;width:100%;height:auto;max-height:100%;overflow:visible}
+  .graph-caption{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    padding:0 2px;
+    font-size:9.5px;
+    color:var(--muted-2);
+    line-height:1.5;
+  }
+  /* ---------- aside ---------- */
+  .aside{
+    flex:0 0 388px;
+    width:388px;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    padding:22px 24px 17px;
+    background:var(--paper-2);
+    border:1px solid rgba(27,42,35,.12);
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(27,42,35,.07);
+    overflow-y:auto;
+    scrollbar-width:thin;
+    scrollbar-color:rgba(27,42,35,.22) transparent;
+  }
+  .aside::-webkit-scrollbar{width:6px}
+  .aside::-webkit-scrollbar-thumb{background:rgba(27,42,35,.18);border-radius:999px}
+  .aside::-webkit-scrollbar-track{background:transparent}
+  .aside-inner{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    min-height:100%;
+    animation:asideEnter .34s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes asideEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .aside-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .text-btn{
+    appearance:none;
+    border:0;
+    background:transparent;
+    padding:2px 0;
+    color:var(--muted);
+    font-size:10px;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    transition:color .18s;
+  }
+  .text-btn:hover{color:var(--ink)}
+  .progress{display:flex;align-items:center;gap:7px}
+  .progress .pg-text{font-family:var(--latin);font-size:9px;letter-spacing:.12em;color:var(--muted)}
+  .nav-arrow{
+    width:22px;
+    height:22px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid var(--line);
+    border-radius:50%;
+    background:transparent;
+    color:var(--ink-2);
+    font-family:var(--latin);
+    font-size:13px;
+    line-height:1;
+    padding:0 0 2px;
+    cursor:pointer;
+    transition:background .18s,color .18s;
+  }
+  .nav-arrow:hover{background:#fffdf8;color:var(--ink)}
+  .nav-arrow:disabled{opacity:.28;cursor:default;background:transparent}
+  .aside-kicker{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--latin);
+    font-size:8.5px;
+    letter-spacing:.17em;
+    color:var(--muted);
+    margin-bottom:6px;
+  }
+  .aside-kicker .kdash{width:18px;height:1px;background:var(--accent,var(--red));opacity:.75}
+  .aside-title{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:29px;
+    line-height:1.22;
+    letter-spacing:.015em;
+    margin:2px 0 11px;
+  }
+  .lead{
+    margin:0;
+    font-size:12.6px;
+    line-height:1.86;
+    color:var(--ink-2);
+    text-align:justify;
+  }
+  .aside-sublead{
+    margin:9px 0 0;
+    padding-left:11px;
+    border-left:2px solid var(--line);
+    font-size:11.4px;
+    line-height:1.75;
+    color:var(--muted);
+    text-align:justify;
+  }
+  .a-quote{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+  .quote-row{border-left:2px solid var(--red);padding-left:11px}
+  .quote-row b{display:block;font-family:var(--serif);font-size:13.5px;line-height:1.35;margin-bottom:2px}
+  .quote-row span{display:block;font-size:11.2px;line-height:1.7;color:var(--muted)}
+  .section-label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:17px 0 8px;
+    font-family:var(--latin);
+    font-size:8.5px;
+    letter-spacing:.16em;
+    color:var(--muted);
+  }
+  .section-label::after{content:"";height:1px;flex:1;background:var(--line-2)}
+  .pillars{display:flex;flex-direction:column;gap:7px}
+  .pillar{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    padding:9px 10px;
+    background:rgba(255,255,255,.55);
+    border:1px solid var(--line-2);
+    border-radius:12px;
+  }
+  .pillar .n{
+    flex:none;
+    font-family:var(--latin);
+    font-size:8.5px;
+    color:var(--accent);
+    border:1px solid currentColor;
+    border-radius:999px;
+    padding:2px 5px;
+    margin-top:1px;
+    opacity:.9;
+  }
+  .pillar b{display:block;font-family:var(--serif);font-size:13px;line-height:1.25}
+  .pillar small{display:block;margin-top:2px;font-family:var(--latin);font-size:7.5px;letter-spacing:.12em;color:var(--muted-2)}
+  .pillar p{margin:2px 0 0;font-size:10.4px;line-height:1.55;color:var(--muted)}
+  .aside-hint{
+    margin-top:14px;
+    padding-top:10px;
+    border-top:1px dashed var(--line);
+    font-size:10.4px;
+    line-height:1.7;
+    color:var(--muted);
+  }
+  .aside-note{
+    margin-top:auto;
+    padding-top:15px;
+    border-top:1px solid var(--line-2);
+    font-size:9.2px;
+    line-height:1.65;
+    color:var(--muted-2);
+  }
+  .inline-epilogue-link{
+    color:var(--red);
+    font-weight:600;
+    text-decoration:underline;
+    text-underline-offset:2px;
+  }
+  .inline-epilogue-link:hover{color:var(--red-2, #8e2b23)}
+  .aside-epilogue-link{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    margin-top:12px;
+    padding:10px 12px;
+    border-radius:11px;
+    background:linear-gradient(135deg,#b33a2e,#7b241e);
+    color:#fff7e8;
+    text-decoration:none;
+    box-shadow:0 8px 20px rgba(120,30,20,.16);
+    transition:transform .18s, box-shadow .18s, filter .18s;
+  }
+  .aside-epilogue-link:hover{transform:translateY(-1px);box-shadow:0 11px 24px rgba(120,30,20,.22);filter:brightness(1.05);text-decoration:none}
+  .aside-epilogue-link .ael-text{font-family:var(--serif);font-size:11px;line-height:1.45}
+  .aside-epilogue-link .ael-text small{display:block;margin-top:2px;font-family:var(--sans);font-size:8.5px;letter-spacing:.04em;color:rgba(255,247,232,.68)}
+  .aside-epilogue-link .ael-arrow{font-family:var(--latin);font-size:15px;opacity:.92}
+  .stage-question{
+    font-family:var(--serif);
+    font-size:12.5px;
+    line-height:1.6;
+    color:var(--accent);
+    margin:-6px 0 12px;
+  }
+  .stage-points{display:flex;flex-direction:column;gap:10px}
+  .point{display:flex;gap:10px;align-items:flex-start}
+  .point .pi{
+    flex:none;
+    width:19px;
+    height:19px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:var(--tint);
+    color:var(--accent);
+    font-family:var(--latin);
+    font-size:8px;
+    margin-top:1px;
+  }
+  .point b{display:block;font-size:12px;line-height:1.35;margin-bottom:2px}
+  .point p{margin:0;font-size:11.2px;line-height:1.72;color:var(--muted)}
+  .tension{
+    margin-top:14px;
+    padding:11px 12px 10px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:11px;
+  }
+  .tension .tl{
+    font-family:var(--latin);
+    font-size:8px;
+    letter-spacing:.15em;
+    color:var(--accent);
+    margin-bottom:4px;
+  }
+  .tension p{
+    margin:0;
+    font-family:var(--serif);
+    font-size:11.1px;
+    line-height:1.75;
+    color:var(--ink-2);
+    text-align:justify;
+  }
+  .node-chiprow{display:flex;align-items:center;gap:8px;margin:2px 0 7px}
+  .type-chip{
+    display:inline-flex;
+    align-items:center;
+    padding:3px 9px;
+    border-radius:999px;
+    background:var(--tint);
+    color:var(--accent);
+    font-size:9.5px;
+    letter-spacing:.04em;
+    border:1px solid rgba(27,42,35,.05);
+  }
+  .node-stage{font-family:var(--latin);font-size:8.5px;letter-spacing:.1em;color:var(--muted-2)}
+  .node-sub{
+    font-family:var(--serif);
+    font-size:12px;
+    line-height:1.5;
+    color:var(--muted);
+    margin:-3px 0 12px;
+  }
+  .rel-list{display:flex;flex-direction:column;gap:6px}
+  .rel-row{
+    display:grid;
+    grid-template-columns:15px 46px 1fr;
+    align-items:center;
+    gap:7px;
+    width:100%;
+    padding:8px 10px;
+    border:1px solid var(--line-2);
+    border-radius:10px;
+    background:transparent;
+    color:inherit;
+    text-align:left;
+    font:inherit;
+    cursor:pointer;
+    transition:background .18s,border-color .18s;
+  }
+  .rel-row:hover{background:#fff;border-color:var(--line)}
+  .rel-row .dir{font-size:11px;color:var(--accent);line-height:1}
+  .rel-row .rel{font-size:10px;color:var(--muted);line-height:1.2;white-space:nowrap}
+  .rel-row .other{font-size:11.3px;font-weight:600;line-height:1.4}
+  .rel-row .other small{display:block;margin-top:1px;font-size:8.5px;font-weight:400;color:var(--muted-2);letter-spacing:.02em}
+  .rel-empty{
+    margin-top:8px;
+    padding:10px 12px;
+    border:1px dashed var(--line);
+    border-radius:10px;
+    background:rgba(255,255,255,.35);
+    font-size:10.5px;
+    line-height:1.7;
+    color:var(--muted);
+  }
+  /* ---------- epilogue ---------- */
+  .tail-tabs{display:flex;align-items:center;gap:5px}
+  .tail-tab{
+    appearance:none;
+    border:1px solid var(--line);
+    background:transparent;
+    color:var(--muted);
+    font-family:var(--sans);
+    font-size:9.5px;
+    line-height:1;
+    padding:5px 8px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .tail-tab:hover{background:#fffdf8;color:var(--ink)}
+  .tail-tab.active{background:var(--red);border-color:var(--red);color:#fff}
+  .value-list{display:flex;flex-direction:column}
+  .value-item{
+    display:flex;
+    align-items:flex-start;
+    gap:11px;
+    padding:9px 0;
+    border-bottom:1px solid var(--line-2);
+  }
+  .value-item:last-child{border-bottom:0}
+  .vbadge{
+    flex:none;
+    width:38px;
+    height:38px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:11px;
+    background:var(--tint,#f7e9e3);
+    color:var(--red);
+    font-family:var(--latin);
+    font-size:11.5px;
+    letter-spacing:.03em;
+    margin-top:1px;
+  }
+  .value-item.key .vbadge{font-family:var(--serif);font-size:12px;letter-spacing:0}
+  .vbody{min-width:0}
+  .vbody b{display:block;font-family:var(--serif);font-size:12.6px;line-height:1.35;margin-bottom:2px}
+  .vbody p{margin:0;font-size:11px;line-height:1.68;color:var(--muted);text-align:justify}
+  .epilogue-quote{
+    margin-top:13px;
+    padding:11px 13px 10px;
+    border-left:3px solid var(--red);
+    background:var(--tint,#f7e9e3);
+    border-radius:11px;
+  }
+  .epilogue-quote .eq-label{
+    font-family:var(--latin);
+    font-size:8px;
+    letter-spacing:.15em;
+    color:var(--red);
+    margin-bottom:4px;
+  }
+  .epilogue-quote p{margin:0;font-family:var(--serif);font-size:11.6px;line-height:1.78;color:var(--ink-2);text-align:justify}
+  /* ---------- footer ---------- */
+  .page-foot{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    border-top:1px solid var(--line);
+    padding-top:8px;
+    font-size:9.2px;
+    line-height:1.55;
+    color:var(--muted-2);
+  }
+  /* ---------- svg ---------- */
+  #graphWrap svg text{user-select:none}
+  .lane-bg{
+    stroke:rgba(27,42,35,.055);
+    stroke-width:1;
+    transition:opacity .22s;
+  }
+  .lane{cursor:pointer}
+  .lane.dim{opacity:.68}
+  .lane.selected .lane-bg{stroke:rgba(27,42,35,.11)}
+  .member-edge{
+    fill:none;
+    stroke-width:1.1;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    opacity:.27;
+    transition:opacity .2s;
+  }
+  .lane.selected .member-edge{opacity:.55}
+  .lane.dim .member-edge{opacity:.14}
+  .edge{
+    fill:none;
+    pointer-events:none;
+    transition:stroke .18s,stroke-opacity .18s,stroke-width .18s;
+  }
+  .edge.cross{stroke:#8d938c;stroke-width:1.02;stroke-opacity:.27}
+  .edge.spine{stroke:#7d827a;stroke-width:1.35;stroke-opacity:.52}
+  .edge.hi{stroke:var(--accent);stroke-opacity:.95;stroke-width:1.55}
+  .edge.dim{stroke-opacity:.06}
+  .node{cursor:pointer;transition:opacity .2s}
+  .node:focus{outline:none}
+  .node.dim{opacity:.40}
+  .node .halo{
+    fill:var(--tint);
+    stroke:var(--accent);
+    stroke-width:1.2;
+    opacity:0;
+    transition:opacity .18s,stroke-width .18s;
+  }
+  .node.hero .halo{fill:none}
+  .node.selected .halo,.node.hover .halo{opacity:1}
+  .node.selected .halo{animation:haloPulse 1.8s ease-in-out infinite}
+  .node.hover .halo{animation:haloPulse 1.8s ease-in-out infinite}
+  @keyframes haloPulse{0%,100%{opacity:.65}50%{opacity:1}}
+  .node.hero.stage-focus .halo{opacity:1;stroke-width:1.8}
+  .node.branch .card{
+    fill:#fffdf8;
+    stroke:rgba(27,42,35,.10);
+    stroke-width:1;
+    transition:stroke .18s,stroke-width .18s;
+  }
+  .node.branch.selected .card,.node.branch.hover .card{stroke:var(--accent);stroke-width:1.4}
+  .node.branch .accent-bar{fill:var(--accent);opacity:.88}
+  .node.branch .label{fill:var(--ink);font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.01em}
+  .node.branch .sub{fill:var(--muted);font-family:var(--sans);font-size:10px;font-weight:400}
+  .node.hero .eyebrow{fill:rgba(255,255,255,.68);font-family:var(--latin);font-size:8.6px;letter-spacing:.13em;font-weight:500}
+  .node.hero .ghost{fill:#fff;opacity:.13;font-family:var(--serif);font-size:38px;font-weight:700}
+  .node.hero .title{fill:#fff;font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.025em}
+  .node.hero .question{fill:rgba(255,255,255,.86);font-family:var(--sans);font-size:10px;font-weight:400}
+  .node.hero .hero-card{transition:filter .18s}
+  .node.hero:hover .hero-card{filter:url(#softShadowStrong)}
+  .judge-tag{font-family:var(--latin);font-size:8px;letter-spacing:.14em}
+  .judge-text{fill:var(--ink-2);font-family:var(--serif);font-size:10.4px;font-weight:600}
+  .edge-label{opacity:0;transition:opacity .16s;pointer-events:none}
+  .edge-label.show{opacity:1}
+  .edge-label rect{fill:#fbf8f1;stroke:rgba(27,42,35,.16);stroke-width:.8}
+  .edge-label text{fill:#505b53;font-family:var(--sans);font-size:9.6px;font-weight:600;letter-spacing:.02em}
+  .edge-label.hi rect{fill:var(--tint);stroke:var(--accent);stroke-opacity:.55}
+  .edge-label.hi text{fill:var(--accent)}
+  .edge-label.spine-label{opacity:1}
+  .edge-label.spine-label rect{fill:#fbf8f1;stroke:rgba(27,42,35,.22)}
+  .edge-label.spine-label text{fill:var(--ink);font-family:var(--serif);font-size:10.2px;font-weight:700;letter-spacing:.04em}
+  /* ---------- responsive ---------- */
+  @media (max-width: 1620px){
+    .thesis-card{flex-basis:560px;width:560px}
+    .aside{flex-basis:360px;width:360px}
+    .factor b,.result b{font-size:15px}
+    h1{font-size:51px}
+    .subtitle .sub-en{display:none}
+  }
+  @media (max-width: 1720px){
+    .workspace{flex-direction:column;gap:22px}
+    .graph-pane{order:1}
+    .aside{order:2;width:100%;max-width:840px;flex-basis:auto;max-height:none;align-self:center}
+    .graph-head{flex-wrap:wrap;padding-bottom:2px}
+    .path-strip{flex-wrap:wrap;overflow:visible;white-space:normal}
+    .title-row{flex-direction:column;align-items:flex-start;gap:14px}
+    .research-q{flex:0 1 auto;width:100%;max-width:720px;margin-bottom:0;border-left:0;border-top:1px solid var(--line);padding:11px 0 0}
+  }
+  @media (max-width: 1360px){
+    .app{padding:18px 20px 14px}
+    .topbar{flex-direction:column;align-items:flex-start;gap:16px}
+    .thesis-card{width:100%;flex-basis:auto}
+    .workspace{flex-direction:column}
+    .aside{width:100%;flex-basis:auto;max-height:none}
+    .graph-head{flex-wrap:wrap;padding-bottom:2px}
+    .path-strip{flex-wrap:wrap;overflow:visible;white-space:normal}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{
+      animation-duration:.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:.01ms !important;
+      scroll-behavior:auto !important;
+    }
+  }
+  .no-anim *, .no-anim *::before, .no-anim *::after{animation:none !important;transition:none !important}
+
+
+  /* ---------- phone: keep the interface usable instead of cropping the desktop layout ---------- */
+  @media (max-width: 800px){
+    html,body{overflow-x:hidden}
+    .app{padding:14px 14px 12px;gap:10px}
+    .kicker{flex-wrap:wrap;row-gap:4px}
+    .kicker .zh{font-size:9.5px}
+    .title-row{gap:10px}
+    h1{font-size:42px;line-height:1.08;margin:10px 0 6px}
+    h1 .h1-en{display:none}
+    .subtitle{font-size:12px;gap:6px;letter-spacing:.04em}
+    .subtitle .sub-en{display:none}
+    .research-q{flex:1 1 auto;width:100%;max-width:none;padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:8px;margin:0}
+    .research-q p{font-size:12.5px;line-height:1.6}
+    .thesis-card{width:100%;flex-basis:auto;padding:12px 12px 10px;border-radius:14px}
+    .thesis-label{font-size:8px;margin-bottom:8px}
+    .formula{gap:3px}
+    .factor,.result{padding:6px 5px;min-width:0}
+    .factor b,.result b{font-size:12px;white-space:normal}
+    .factor span,.result span{display:none}
+    .op,.arrow{font-size:11px;padding:0 1px}
+    .formula-note{font-size:9.5px;line-height:1.5;margin-top:8px;padding-top:6px}
+    .workspace{gap:16px}
+    .graph-head{gap:8px;align-items:flex-start}
+    .path-strip{gap:1px;width:100%}
+    .path-step{font-size:9.2px;padding:4px 5px;gap:4px}
+    .path-step .pnum{font-size:8px}
+    .ps-label{font-size:7.5px}
+    .epilogue-cta{padding:4px 8px;gap:6px;border-radius:9px}
+    .epilogue-cta .ec-title{font-size:10px}
+    .epilogue-cta .ec-sub{display:none}
+    .epilogue-cta .ec-arrow{font-size:12px}
+    .tools{gap:5px}
+    .tool-btn{font-size:9px;padding:5px 8px}
+    .graph-wrap{width:100%;justify-content:flex-start;align-items:flex-start;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+    #graphWrap svg{width:1020px;max-width:none;max-height:none;height:auto}
+    .graph-caption{flex-direction:column;gap:2px;font-size:8.5px}
+    .graph-caption::after{content:"手机可左右滑动查看完整图谱";color:var(--muted)}
+    .aside{padding:16px 16px 14px;border-radius:16px}
+    .page-foot{flex-direction:column;align-items:flex-start;gap:4px;font-size:8.5px;line-height:1.5}
+  }
+
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="title-block">
+      <div class="kicker">
+        <span class="seal">析</span>
+        <span>CASE STUDY</span>
+        <span class="sl"></span>
+        <span class="zh">中国新能源汽车产业 · 案例分析</span>
+      </div>
+      <div class="title-row">
+        <div class="title-main">
+          <h1>换道超车<span class="h1-en">THE LANE-CHANGE</span></h1>
+          <p class="subtitle">
+            <span>中国新能源汽车产业的追赶逻辑与系统优势</span>
+            <span class="dot">/</span>
+            <span>知识图谱</span>
+            <span class="sub-en">CASE ANALYSIS · 2025 DATA</span>
+          </p>
+        </div>
+        <div class="research-q">
+          <div class="rq-label">RESEARCH QUESTION / 研究问题</div>
+          <p>为什么后发者能完成体系性赶超？<br>这种优势又能否持续？</p>
+        </div>
+      </div>
+    </div>
+    <div class="thesis-card" aria-label="分析框架">
+      <div class="thesis-label">分析框架 / ANALYTICAL FRAMEWORK</div>
+      <div class="formula">
+        <div class="factor" style="--accent:#9B6A24"><b>机会窗口</b><span>WHY NOW</span></div>
+        <span class="op">×</span>
+        <div class="factor" style="--accent:#1F7566"><b>能力基础</b><span>WHY CHINA</span></div>
+        <span class="op">×</span>
+        <div class="factor" style="--accent:#3E4E80"><b>制度安排</b><span>WHY IT WORKS</span></div>
+        <span class="arrow">→</span>
+        <div class="result"><b>系统优势</b><span>LANE-CHANGE</span></div>
+      </div>
+      <div class="formula-note">换道只是打开可能，超车取决于系统能力。</div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="graph-pane">
+      <div class="graph-head">
+        <div class="path-strip" id="pathStrip"></div>
+        <div class="tools">
+          <button class="tool-btn" id="toggleLabels" type="button" aria-pressed="true" title="总览时显示 / 隐藏全部跨层关系标签；聚焦时只显示与当前选择相关的关系">关系标签</button>
+          <button class="tool-btn" id="resetView" type="button">重置聚焦</button>
+        </div>
+      </div>
+      <div class="graph-wrap" id="graphWrap" aria-label="换道超车案例分析知识图谱"></div>
+      <div class="graph-caption">
+        <span>节点 = 分析概念 / 机制 / 证据 ｜ 连线 = 跨层影响或支撑关系</span>
+        <span>点击阶段或节点查看解读 · ← → 切换 · Esc 返回全图</span>
+      </div>
+    </section>
+    <aside class="aside" id="aside" aria-live="polite"></aside>
+  </main>
+
+  <footer class="page-foot">
+    <span>数据：中国汽车工业协会（2025年）· 工业和信息化部 ｜ 理论参照：技术—经济范式 / 路径创造 / 国家创新体系</span>
+    <span>案例分析知识图谱 · 节点与关系为分析性建构</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  const initialParams = new URLSearchParams(location.search);
+  if (initialParams.get("static") === "1") document.documentElement.classList.add("no-anim");
+  if (initialParams.get("tail") === "meaning" || initialParams.get("tail") === "youth") {
+    location.replace("epilogue.html?chapter=" + initialParams.get("tail"));
+    return;
+  }
+
+  /* ======================== 数据 ======================== */
+
+  const stages = [
+    {
+      id:"s1", num:"01", role:"问题起点", en:"WHY NOT", title:"旧赛道之困",
+      question:"为什么不能靠“弯道超车”？",
+      kind:"约束条件", color:"#50636C", dark:"#34434A", tint:"#EDF2F2",
+      summary:"旧赛道的优势是体系性的：技术、品牌、渠道、规模与标准彼此锁定。追赶者若只在同一轨道上做局部改良，就会陷入“追赶—落后—再追赶”的循环。换道，是跳出这套规则。",
+      points:[
+        {title:"体系壁垒", text:"机械技术、品牌渠道、规模经济彼此强化，单点突破无法改变整体格局。"},
+        {title:"路径依赖", text:"既有产线、供应链、人才与标准构成沉没成本，越成功越难自我替代。"},
+        {title:"规则锁定", text:"排放、安全与认证规则由先行者主导，后发者只能在既定规则内竞争。"}
+      ],
+      tension:"旧壁垒并非“不可打破”，而是“打破的成本太高”。若新轨道能绕开部分旧壁垒，后发者才有机会压缩追赶周期。",
+      judgment:"在旧轨道上，\n追赶者只能按先行者的规则竞争。",
+      nodes:[
+        {id:"s1_mech", label:"机械技术壁垒", sub:"发动机 · 变速箱 · 底盘", detail:"发动机、变速箱、底盘及专利工艺构成“隐性知识”壁垒；竞争对手难以在短期内复制，供应链协同又进一步加深了壁垒。"},
+        {id:"s1_brand", label:"品牌与渠道壁垒", sub:"品牌心智 · 经销网络 · 售后", detail:"全球品牌心智、经销网络、售后与金融服务体系相互强化；品牌溢价带来更高利润，再反哺研发与渠道。"},
+        {id:"s1_scale", label:"规模经济", sub:"千万辆级 · 成本摊销", detail:"先行者以千万辆级的年产销规模摊薄研发、制造与采购成本；后发者更难跨过盈亏平衡线，也难以进入正向循环。"},
+        {id:"s1_path", label:"路径依赖", sub:"资产 · 供应链 · 组织惯性", detail:"既有产线、供应链、人才与标准体系形成沉没成本；越成功的企业，越难用新路线替代旧路线。"},
+        {id:"s1_rules", label:"规则与标准", sub:"排放 · 安全 · 认证", detail:"排放、安全、认证规则由先行者主导，后发者往往只能做“规则接受者”，难以定义竞争方式。"}
+      ]
+    },
+    {
+      id:"s2", num:"02", role:"机会条件", en:"WHY NOW", title:"换道窗口",
+      question:"为什么是现在、为什么有可能？",
+      kind:"机会条件", color:"#9B6A24", dark:"#6F4A17", tint:"#F7EEDD",
+      summary:"窗口来自技术的不连续性：动力总成简化、电子电气架构集中、软件定义汽车，让旧优势部分失效；电池、材料等新供应链尚未定型，先行者与后发者被拉回接近的起跑线。",
+      points:[
+        {title:"技术不连续", text:"旧优势的可迁移性下降，电池、电子、软件与数据成为新的竞争要素。"},
+        {title:"链条未定型", text:"电池、材料、芯片等新环节尚未垄断，新的分工与标准正在形成。"},
+        {title:"需求与预期", text:"双碳与能源安全提供长期拉力；跨周期政策稳定企业预期。"}
+      ],
+      tension:"窗口是公共的，并非中国独有；真正稀缺的，是把窗口转成产业规模的能力。换道成功的前提，是能力基础与制度安排同时到位。",
+      judgment:"窗口是公共的，\n把窗口变成规模才是分水岭。",
+      nodes:[
+        {id:"s2_paradigm", label:"技术范式转换", sub:"三电替代动力总成", detail:"动力总成简化、电子电气架构集中化、软件定义汽车，使“机械精密”优势部分失效；竞争要素转向电池、电子、软件与数据。"},
+        {id:"s2_chain", label:"产业链重构", sub:"电池 · 材料 · 芯片新链", detail:"电池、材料、芯片等新环节尚未形成全球垄断，新的分工与标准还在形成，后发者可以与先行者同步进入。"},
+        {id:"s2_energy", label:"能源与气候约束", sub:"双碳目标 · 能源安全", detail:"碳达峰碳中和目标与石油对外依存度高，构成电动化的长期政策拉力，也让电动化同时具有能源安全与气候治理的合法性。"},
+        {id:"s2_intl", label:"国际路线分化", sub:"混动 · 纯电 · 氢能并行", detail:"日系长期深耕混动/氢能，欧洲受排放法规驱动但本土电池产业链不足，美国长于软件与创新生态；路线与节奏的分化扩大了后发者的选择空间。"},
+        {id:"s2_policy", label:"政策连续性", sub:"试点 · 规划 · 稳定预期", detail:"从2009年“十城千辆”到《新能源汽车产业发展规划（2021—2035年）》，跨周期政策释放稳定预期，使企业敢于做长周期投入。"}
+      ]
+    },
+    {
+      id:"s3", num:"03", role:"竞争维度", en:"WHAT", title:"新赛道",
+      question:"换的到底是什么“道”？",
+      kind:"竞争维度", color:"#1F7566", dark:"#125246", tint:"#E5F1EC",
+      summary:"换道换的不是“油”和“电”这一个变量，而是整个竞争维度：从机械制造能力，转向“三电+芯片+软件+数据”的系统能力；从一次性卖车，转向持续服务和体验迭代。",
+      points:[
+        {title:"动力革命", text:"三电系统替代发动机与变速箱，价值向电池、电驱动与电子电气架构转移。"},
+        {title:"智能革命", text:"软件定义汽车，竞争从硬件参数转向智能体验、数据闭环与持续迭代。"},
+        {title:"生态革命", text:"产业链、产品定义与商业模式同时重构，汽车成为移动智能终端与能源节点。"}
+      ],
+      tension:"换道不是全面替代。燃油车与插混/增程等过渡路线仍将长期共存；真正的分水岭，是智能化能否形成新的技术壁垒。",
+      judgment:"换道不是换动力，\n而是换竞争维度。",
+      nodes:[
+        {id:"s3_elec", label:"电动化", sub:"电池 · 电机 · 电控", detail:"三电系统取代发动机与变速箱，整车价值向电池、电驱动和电子电气架构转移；动力总成从“核心壁垒”变成“新供应链”。"},
+        {id:"s3_intel", label:"智能化", sub:"智驾 · 座舱 · OTA", detail:"软件定义汽车：产品竞争从硬件参数转向智能体验、数据闭环与持续迭代能力，电子电气架构和软件成为新的护城河。"},
+        {id:"s3_net", label:"网联化", sub:"车路云 · V2X · 数据闭环", detail:"车联网、车路协同与数据闭环，把汽车接入交通、能源与城市系统；汽车成为移动智能终端、储能单元和能源节点。"},
+        {id:"s3_chain", label:"产业链重构", sub:"材料 — 电池 — 芯片 — 软件", detail:"从垂直整合的机械供应链，转向材料、电池、芯片、软件、数据组成的网状生态；竞争变成供应链生态与系统集成能力的竞争。"},
+        {id:"s3_business", label:"产品与商业模式", sub:"移动终端 · 服务化 · 全生命周期", detail:"从一次性卖车，转向直营、换电、充电服务、软件订阅与全生命周期服务；车企与用户的关系被重写。"}
+      ]
+    },
+    {
+      id:"s4", num:"04", role:"转化机制", en:"HOW", title:"超车机制",
+      question:"后发优势如何变成系统优势？",
+      kind:"机制要素", color:"#3E4E80", dark:"#2A365F", tint:"#E9ECF5",
+      summary:"换道只提供可能性，超车取决于把可能性变成系统能力。中国的机制不是“补贴多少”的单点变量，而是有为政府、有效市场、超大规模市场、完整产业链、基础设施与企业家精神的协同，形成“规模—学习—降本—再投入”的正反馈。",
+      points:[
+        {title:"政府与市场", text:"长期规划、试点—推广、补贴退坡与双积分，逐步把外部激励转为市场规则。"},
+        {title:"规模与链条", text:"超大市场摊薄成本，完整产业链与集群缩短迭代，充电网络扩展场景。"},
+        {title:"主体与人才", text:"企业家精神、工程师红利与资本市场，支撑高强度研发和快速试错。"}
+      ],
+      tension:"产业政策的关键不是替代市场，而是“创造条件—引入竞争—及时退出”。若补贴长期化、竞争不充分，规模优势也可能变成产能过剩与低水平内卷。",
+      judgment:"关键不是补贴，\n而是竞争、规模与退出的组合。",
+      nodes:[
+        {id:"s4_gov", label:"有为政府", sub:"规划 · 试点—推广 · 补贴退坡", detail:"通过长期规划、试点—推广、购置补贴、双积分等政策组合，先创造初始市场，再逐步把直接补贴转为规则约束和需求侧工具。"},
+        {id:"s4_market", label:"有效市场", sub:"开放竞争 · 优胜劣汰", detail:"放开外资股比、引入特斯拉独资，形成“鲶鱼效应”；价格、用户与资本市场共同筛选企业，优胜劣汰提高产业效率。"},
+        {id:"s4_scale", label:"超大规模市场", sub:"规模经济 · 场景与数据", detail:"单一超大市场摊薄研发和制造成本，提供多样场景与数据，形成“规模—学习—降本—再投入”的正反馈。"},
+        {id:"s4_industry", label:"完整产业链与集群", sub:"长三角 · 珠三角 · 成渝", detail:"从材料、电池到整车、充电网络的完整配套，加上长三角、珠三角、成渝等集群，大幅缩短研发与迭代周期。"},
+        {id:"s4_infra", label:"基础设施先行", sub:"充电网 · 换电站 · 电网", detail:"充电与换电网络“适度超前”布局，缓解里程焦虑、扩展使用场景；电网与新能源发电协同，构成电动化的底层支撑。"},
+        {id:"s4_talent", label:"企业家与工程师红利", sub:"比亚迪 · 宁德时代 · 造车新势力", detail:"企业家精神、规模庞大的理工科人才、工程师红利与资本市场，共同支撑高强度研发、快速试错与组织迭代。比亚迪的垂直整合、宁德时代的专注、造车新势力的用户思维，是互补的组织样本。"}
+      ]
+    },
+    {
+      id:"s5", num:"05", role:"事实检验", en:"PROOF", title:"超车证据",
+      question:"“超车”已经发生了吗？",
+      kind:"事实证据", color:"#A8372C", dark:"#7A251E", tint:"#F7E6E2",
+      summary:"从规模、渗透率、出口和产业生态看，“超车”已从愿景变成事实：2025年新能源汽车销量1649万辆、新车销量占比47.9%，出口261.5万辆、同比翻倍；更关键的是，中国形成了从材料、电池到整车和充电网络的完整生态。",
+      points:[
+        {title:"规模", text:"2025年销量1649万辆，新车销量占比47.9%，国内销量占比50.8%；产销连续11年全球第一。"},
+        {title:"出海", text:"2025年出口261.5万辆，同比增长103.7%，从整车贸易走向产业链出海。"},
+        {title:"生态", text:"龙头与供应链共同崛起，材料、电池、整车与充电网络形成完整生态。"}
+      ],
+      tension:"但“规模第一”不等于“技术全面领先”：汽车芯片、基础软件、高端装备仍是短板；价格战下行业利润率承压，“大而不强”的风险并未消失。",
+      judgment:"超车已经发生，\n但“大”还不等于“强”。",
+      nodes:[
+        {id:"s5_scale", label:"规模与渗透", sub:"2025年销量 1649万辆", detail:"2025年新能源汽车产销分别为1662.6万辆和1649万辆，同比增长29.0%和28.2%；新车销量占比47.9%，国内销量占比50.8%。产销规模连续11年居全球第一。"},
+        {id:"s5_export", label:"出口跃升", sub:"2025年出口 261.5万辆", detail:"2025年新能源汽车出口261.5万辆，同比增长103.7%，较2024年的128.4万辆翻倍；出口从整车贸易延伸到电池、材料与本地化产能。"},
+        {id:"s5_leaders", label:"龙头企业", sub:"比亚迪 · 宁德时代", detail:"比亚迪新能源汽车销量全球领先；宁德时代动力电池装机量连续多年全球第一。龙头与上下游企业共同进入全球供应链。"},
+        {id:"s5_tech", label:"技术进阶", sub:"刀片电池 · CTP/CTC · 800V", detail:"刀片电池、CTP/CTC、800V高压平台、换电与组合辅助驾驶等，使中国企业在部分环节从“跟随”走向“并跑/领跑”。"},
+        {id:"s5_chain", label:"产业链地位", sub:"材料 — 电池 — 整车 — 充电", detail:"正极、负极、电解液、隔膜、动力电池等环节形成全球份额优势，充电基础设施规模也居世界前列；产业竞争已从单点产品转向“链与链”的竞争。"},
+        {id:"s5_marketdrive", label:"市场驱动增强", sub:"补贴退出后仍高增长", detail:"在购置补贴退出、价格竞争加剧的背景下仍保持高增长，说明增长动力正从政策驱动转向市场驱动；但购置税减免、路权等政策工具仍在，完全市场化尚需观察。"}
+      ]
+    },
+    {
+      id:"s6", num:"06", role:"边界反思", en:"NEXT", title:"隐忧与启示",
+      question:"领先，能持续吗？",
+      kind:"风险变量", color:"#644470", dark:"#46304F", tint:"#EEE8F2",
+      summary:"超车不是终局。随着各国都进入新能源赛道，窗口收窄，竞争回到体系能力与前沿创新；中国要从“规模领先”走向“技术引领”和“全球经营”，还要穿越贸易壁垒、内卷、资源与技术路线不确定性的考验。",
+      points:[
+        {title:"外部压力", text:"关税、补贴本地化与供应链审查，使出海从“贸易”变成“本地化经营”。"},
+        {title:"内部短板", text:"汽车芯片、基础软件、高端装备与工业软件仍受制于人；价格战压缩创新投入。"},
+        {title:"下一赛点", text:"固态电池、智能化下半场、品牌溢价与全球服务网络，决定谁能继续领先。"}
+      ],
+      tension:"领先是动态的。上一轮的换道成功，不代表下一轮还能换道成功；从“追赶者”到“引领者”，需要从政策/规模红利转向创新红利。",
+      judgment:"下一轮换道，\n可能随时重写今天的领先。",
+      nodes:[
+        {id:"s6_external", label:"外部围堵", sub:"反补贴税 · IRA · 本地化", detail:"欧盟反补贴税、美国《通胀削减法案》（IRA）与关税、供应链本地化要求，抬高出口成本；出海从“贸易”转向“本地化经营”与合规竞争。"},
+        {id:"s6_techgap", label:"核心技术短板", sub:"汽车芯片 · 基础软件 · 高端装备", detail:"汽车芯片、操作系统/基础软件、高端装备与工业软件仍有对外依赖；智能化越深入，这些“底层能力”越关键。"},
+        {id:"s6_involution", label:"内卷与盈利", sub:"价格战 · 利润率 · 产能", detail:"价格竞争压缩利润空间，部分环节出现过度扩张；若长期以价格战替代创新投入，可能透支产业升级的后劲。"},
+        {id:"s6_resource", label:"资源与安全", sub:"锂 · 钴 · 镍 · 电池回收", detail:"关键矿产对外依存度较高，价格波动影响成本；电池安全、退役回收与全生命周期碳足迹，成为新的准入门槛。"},
+        {id:"s6_route", label:"技术路线不确定", sub:"固态电池 · 氢能 · 智能化", detail:"固态电池、钠离子、氢能等路线仍在演进；智能化“下半场”的规则尚未定型，今天的领先并不保证明天的领先。"},
+        {id:"s6_innovation", label:"从规模到创新", sub:"品牌溢价 · 全球化经营", detail:"下一步要从政策/规模红利转向前沿创新、品牌溢价与本地化全球经营，完成从“追赶者”到“引领者”的角色转换。"}
+      ]
+    }
+  ];
+
+  const crossEdgesData = [
+    {source:"s2_paradigm", target:"s1_mech", rel:"削弱"},
+    {source:"s2_chain", target:"s1_path", rel:"松动"},
+    {source:"s2_policy", target:"s1_rules", rel:"改写"},
+    {source:"s2_paradigm", target:"s3_elec", rel:"催生"},
+    {source:"s2_chain", target:"s3_chain", rel:"孕育"},
+    {source:"s2_energy", target:"s3_elec", rel:"驱动"},
+    {source:"s2_intl", target:"s3_elec", rel:"竞逐"},
+    {source:"s3_elec", target:"s4_industry", rel:"依托"},
+    {source:"s3_intel", target:"s4_market", rel:"牵引"},
+    {source:"s3_net", target:"s4_infra", rel:"要求"},
+    {source:"s3_business", target:"s4_scale", rel:"激活"},
+    {source:"s4_scale", target:"s5_scale", rel:"放大"},
+    {source:"s4_industry", target:"s5_chain", rel:"支撑"},
+    {source:"s4_gov", target:"s5_marketdrive", rel:"退坡倒逼"},
+    {source:"s4_talent", target:"s5_tech", rel:"驱动"},
+    {source:"s4_market", target:"s5_leaders", rel:"筛选"},
+    {source:"s4_infra", target:"s5_marketdrive", rel:"托底"},
+    {source:"s5_export", target:"s6_external", rel:"遭遇"},
+    {source:"s5_tech", target:"s6_techgap", rel:"暴露"},
+    {source:"s5_chain", target:"s6_resource", rel:"牵动"},
+    {source:"s5_marketdrive", target:"s6_innovation", rel:"要求"},
+    {source:"s5_scale", target:"s6_involution", rel:"伴随"}
+  ];
+
+  const spineEdgesData = [
+    {source:"s1", target:"s2", rel:"倒逼"},
+    {source:"s2", target:"s3", rel:"开启"},
+    {source:"s3", target:"s4", rel:"要求"},
+    {source:"s4", target:"s5", rel:"兑现"},
+    {source:"s5", target:"s6", rel:"检验"}
+  ];
+
+  const OVERVIEW = {
+    lead:"“换道超车”的本质，不是在同一条技术轨道上跑得更快，而是切换竞争维度：技术范式转换为后发者打开机会窗口，超大规模市场与完整产业链构成能力基础，政策、市场与基础设施的协同把“可能”变成“现实”。",
+    sublead:"判断：换道成功的关键，不在于出现一两项新技术，而在于把技术窗口转化为产业规模与制度优势；超车能否持续，则取决于能否在窗口关闭前完成能力升级。",
+    pillars:[
+      {n:"01", title:"机会窗口", en:"WHY NOW", accent:"#9B6A24", text:"技术范式转换 · 产业链重构 · 能源与气候约束"},
+      {n:"02", title:"能力基础", en:"WHY CHINA", accent:"#1F7566", text:"超大规模市场 · 完整产业链 · 企业家与工程师红利"},
+      {n:"03", title:"制度安排", en:"WHY IT WORKS", accent:"#3E4E80", text:"有效政府 · 有效市场 · 基础设施先行"}
+    ],
+    note:"数据截至2025年；来源：中国汽车工业协会、工业和信息化部。本图为案例分析的简化框架，非官方统计图。"
+  };
+
+  const EPILOGUE = {
+    meaning: {
+      id:"meaning",
+      num:"01",
+      kicker:"EPILOGUE 01 / 时代方位",
+      title:"新时代意义",
+      question:"从产业突围到时代命题",
+      lead:"新能源汽车的“换道超车”，不只是一次产业位次的变化，更是新时代发展逻辑的生动切片、新发展理念在产业领域的一次集中实践：以科技创新引领产业创新，以产业升级支撑高质量发展，以绿色转型回应人民对美好生活的需要。",
+      section:"四重意义 / FOUR DIMENSIONS",
+      items:[
+        {n:"01", title:"发展新质生产力", text:"不是简单的产品替代，而是技术、生产要素与产业组织的系统性重构；它带动材料、电池、芯片、软件等新增长点，是建设现代化产业体系的一个缩影。"},
+        {n:"02", title:"推动高质量发展", text:"从政策驱动走向市场驱动、从规模扩张走向创新引领。案例也提示：高质量发展必须依靠技术进步和效率提升，而不是低水平重复与内卷。"},
+        {n:"03", title:"服务绿色转型与安全发展", text:"电动化与新能源发电、储能、电网协同，既服务“双碳”目标，也有助于降低石油对外依存度，体现统筹发展和安全的思路。"},
+        {n:"04", title:"提供中国式现代化的产业样本", text:"“有效市场+有为政府”的协同、超大规模市场的牵引、开放竞争中的学习，展示了后发者在新的赛道上形成发展路径的可能。"}
+      ],
+      quote:"从“汽车大国”迈向“汽车强国”，换道超车的意义不止于一个产业，更在于验证了一种面向未来的发展方式；但核心技术短板也在提醒：真正的考验，是把规模优势转化为创新优势。",
+      note:"尾章 · 从产业案例到时代命题"
+    },
+    youth: {
+      id:"youth",
+      num:"02",
+      kicker:"EPILOGUE 02 / 青春坐标",
+      title:"青年启示",
+      question:"把个人成长放进时代坐标",
+      lead:"对新时代青年而言，产业在换道，个人也在寻找自己的赛道。这个案例的启示不是盲目追逐风口，而是在时代坐标中辨认窗口、积累能力、做出选择并长期坚持。",
+      section:"四个关键词 / FOUR KEYS",
+      items:[
+        {k:"识势", title:"看清时代方位", text:"关注新一轮科技革命和产业变革的方向，把个人理想融入国家发展和人民需要；在选择赛道时，既看个人兴趣，也看时代坐标。"},
+        {k:"蓄能", title:"练就过硬本领", text:"换道需要底气。打牢基础、跨界学习、提升解决复杂问题的能力；创新来自长期积累，而不是短期流量。"},
+        {k:"笃行", title:"到真实问题中去", text:"敢到新领域、产业一线和困难处去试错，在开放竞争中学习，在真实问题中成长，把“想干事”变成“能干事、干成事”。"},
+        {k:"致远", title:"保持长期主义", text:"既有“换道”的勇气，也有“长跑”的定力；保持全球视野、规则意识和开放胸怀。领先不是终点，成长需要持续迭代。"}
+      ],
+      quote:"时代给了我们“换道”的窗口；青年要做的，是练就跑完全程的本领。",
+      note:"尾章 · 从时代命题到个人成长"
+    }
+  };
+
+  /* ======================== 基础结构 ======================== */
+
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const W = 1460, H = 780;
+  const LANE_W = 216, LANE_H = 760, LANE_TOP = 6, LANE_GAP = 28, LANE_X0 = 12, LANE_STEP = 244;
+  const HERO = {dx:12, y:18, w:192, h:104};
+  const BRANCH = {dx:16, y:144, w:184, h:72, lastBottom:646};
+  const JUDGE = {dx:16, y:672, w:184, h:62};
+
+  const stageById = id => stages.find(s => s.id === id);
+  const nodeMap = new Map();
+  const nodePos = new Map();
+  const laneInfo = new Map();
+  const allEdges = [];
+  const edgeById = new Map();
+
+  stages.forEach((st, index) => {
+    st.index = index;
+    nodeMap.set(st.id, {id:st.id, stageId:st.id, isHero:true, label:st.title, sub:st.question});
+    st.nodes.forEach(nd => nodeMap.set(nd.id, {id:nd.id, stageId:st.id, isHero:false, label:nd.label, sub:nd.sub}));
+  });
+
+  const stageOf = id => nodeMap.get(id).stageId;
+
+  spineEdgesData.forEach((e, i) => {
+    allEdges.push({...e, id:"sp"+(i+1), type:"spine", sourceStage:stageOf(e.source), targetStage:stageOf(e.target), markerStage:stageOf(e.source)});
+  });
+  crossEdgesData.forEach((e, i) => {
+    allEdges.push({...e, id:"e"+(i+1), type:"cross", sourceStage:stageOf(e.source), targetStage:stageOf(e.target), markerStage:stageOf(e.source)});
+  });
+  allEdges.forEach(e => edgeById.set(e.id, e));
+
+  stages.forEach((st, i) => {
+    const laneX = LANE_X0 + i * LANE_STEP;
+    laneInfo.set(st.id, {x:laneX});
+    nodePos.set(st.id, {x:laneX + HERO.dx, y:HERO.y, w:HERO.w, h:HERO.h});
+    const n = st.nodes.length;
+    const span = BRANCH.lastBottom - BRANCH.y - BRANCH.h;
+    const step = n > 1 ? span / (n - 1) : 0;
+    st.nodes.forEach((nd, k) => {
+      nodePos.set(nd.id, {x:laneX + BRANCH.dx, y:BRANCH.y + k * step, w:BRANCH.w, h:BRANCH.h, order:k});
+    });
+  });
+
+  function svgEl(tag, attrs, parent){
+    const el = document.createElementNS(SVG_NS, tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(k => {
+        if (attrs[k] !== undefined && attrs[k] !== null) el.setAttribute(k, attrs[k]);
+      });
+    }
+    if (parent) parent.appendChild(el);
+    return el;
+  }
+
+  function textUnits(str){
+    let u = 0;
+    for (const ch of String(str)) {
+      if (ch === " ") u += .34;
+      else if (/[\u4e00-\u9fff]/.test(ch)) u += 1;
+      else if (/[，。、；：？！“”‘’（）《》·—]/.test(ch)) u += .55;
+      else u += .58;
+    }
+    return u;
+  }
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  }
+
+  /* ======================== 构建 SVG ======================== */
+
+  const graphWrap = document.getElementById("graphWrap");
+  const svg = svgEl("svg", {viewBox:`0 0 ${W} ${H}`, role:"img", "aria-label":"换道超车案例分析知识图谱"});
+  graphWrap.appendChild(svg);
+
+  const defs = svgEl("defs", {}, svg);
+  stages.forEach(st => {
+    const lg = svgEl("linearGradient", {id:"hero-"+st.id, x1:"0", y1:"0", x2:"1", y2:"1"}, defs);
+    svgEl("stop", {offset:"0%", "stop-color":st.color}, lg);
+    svgEl("stop", {offset:"100%", "stop-color":st.dark}, lg);
+  });
+  const shadow = svgEl("filter", {id:"softShadow", x:"-35%", y:"-35%", width:"170%", height:"170%"}, defs);
+  svgEl("feDropShadow", {dx:"0", dy:"6", stdDeviation:"7", "flood-color":"#1b2a23", "flood-opacity":"0.16"}, shadow);
+  const shadowStrong = svgEl("filter", {id:"softShadowStrong", x:"-40%", y:"-40%", width:"180%", height:"180%"}, defs);
+  svgEl("feDropShadow", {dx:"0", dy:"9", stdDeviation:"10", "flood-color":"#1b2a23", "flood-opacity":"0.22"}, shadowStrong);
+
+  function addMarker(id, fill){
+    const m = svgEl("marker", {id:id, viewBox:"0 0 10 10", refX:"9", refY:"5", markerWidth:"5.5", markerHeight:"5.5", orient:"auto", markerUnits:"strokeWidth", overflow:"visible"}, defs);
+    svgEl("path", {d:"M 0 0 L 10 5 L 0 10 z", fill:fill}, m);
+  }
+  addMarker("arrow-neutral", "#7d827a");
+  stages.forEach(st => addMarker("arrow-"+st.id, st.color));
+
+  const lanesG = svgEl("g", {id:"lanes"}, svg);
+  const edgesG = svgEl("g", {id:"edges"}, svg);
+  const nodesG = svgEl("g", {id:"nodes"}, svg);
+  const labelsG = svgEl("g", {id:"labels"}, svg);
+
+  const laneEls = new Map();
+  const nodeEls = new Map();
+  const labelEls = [];
+
+  // lanes + rails
+  stages.forEach(st => {
+    const laneX = laneInfo.get(st.id).x;
+    const laneG = svgEl("g", {class:"lane", "data-stage":st.id}, lanesG);
+    laneEls.set(st.id, laneG);
+    svgEl("rect", {class:"lane-bg", x:laneX, y:LANE_TOP, width:LANE_W, height:LANE_H, rx:22, fill:st.tint}, laneG);
+  });
+
+  stages.forEach(st => {
+    const laneX = laneInfo.get(st.id).x;
+    const laneG = laneEls.get(st.id);
+    const hero = nodePos.get(st.id);
+    const cx = hero.x + hero.w/2;
+    const railX = laneX + 8;
+    const lastPos = nodePos.get(st.nodes[st.nodes.length - 1].id);
+    const lastCy = lastPos.y + lastPos.h/2;
+    const bottom = hero.y + hero.h;
+    const d = "M " + cx + " " + bottom +
+              " L " + cx + " " + (bottom + 8) +
+              " L " + (railX + 8) + " " + (bottom + 8) +
+              " Q " + railX + " " + (bottom + 8) + " " + railX + " " + (bottom + 16) +
+              " L " + railX + " " + lastCy;
+    svgEl("path", {class:"member-edge", d:d, stroke:st.color}, laneG);
+    st.nodes.forEach(nd => {
+      const p = nodePos.get(nd.id);
+      const cy = p.y + p.h/2;
+      svgEl("line", {class:"member-edge", x1:railX, y1:cy, x2:p.x, y2:cy, stroke:st.color}, laneG);
+    });
+  });
+
+  function geometryFor(e){
+    const s = nodePos.get(e.source);
+    const t = nodePos.get(e.target);
+    if (e.type === "spine") {
+      const y = HERO.y + HERO.h/2;
+      const x1 = s.x + s.w + 2;
+      const x2 = t.x - 2;
+      return {d:"M " + x1 + " " + y + " L " + x2 + " " + y, x:(x1+x2)/2, y:y};
+    }
+    const sc = s.x + s.w/2;
+    const tc = t.x + t.w/2;
+    if (sc < tc) {
+      const x1 = s.x + s.w + 2, y1 = s.y + s.h/2;
+      const x2 = t.x - 2, y2 = t.y + t.h/2;
+      const k = Math.max(27, Math.min(46, Math.abs(x2 - x1) * .45));
+      return {d:"M " + x1 + " " + y1 + " C " + (x1+k) + " " + y1 + ", " + (x2-k) + " " + y2 + ", " + x2 + " " + y2, x:(x1+x2)/2, y:(y1+y2)/2};
+    }
+    const x1 = s.x - 2, y1 = s.y + s.h/2;
+    const x2 = t.x + t.w + 2, y2 = t.y + t.h/2;
+    const k = Math.max(27, Math.min(46, Math.abs(x2 - x1) * .45));
+    return {d:"M " + x1 + " " + y1 + " C " + (x1-k) + " " + y1 + ", " + (x2+k) + " " + y2 + ", " + x2 + " " + y2, x:(x1+x2)/2, y:(y1+y2)/2};
+  }
+
+  allEdges.forEach(e => {
+    const geom = geometryFor(e);
+    e.geom = geom;
+    const st = stageById(e.markerStage);
+    const path = svgEl("path", {
+      class:"edge " + e.type,
+      d:geom.d,
+      "data-edge":e.id,
+      "marker-end":"url(#arrow-neutral)",
+      style:"--accent:" + st.color + ";--tint:" + st.tint
+    }, edgesG);
+    e.el = path;
+  });
+
+  // nodes
+  function buildHeroNode(st){
+    const p = nodePos.get(st.id);
+    const g = svgEl("g", {
+      class:"node hero",
+      "data-id":st.id,
+      "data-kind":"hero",
+      "data-stage":st.id,
+      tabindex:"0",
+      role:"button",
+      "aria-label":"阶段 " + st.num + " " + st.title + "：" + st.question,
+      style:"--accent:" + st.color + ";--tint:" + st.tint
+    }, nodesG);
+    svgEl("rect", {class:"halo", x:p.x-4, y:p.y-4, width:p.w+8, height:p.h+8, rx:19}, g);
+    svgEl("rect", {class:"hero-card", x:p.x, y:p.y, width:p.w, height:p.h, rx:16, fill:"url(#hero-" + st.id + ")", filter:"url(#softShadow)"}, g);
+    const eyebrow = svgEl("text", {class:"eyebrow", x:p.x+14, y:p.y+23}, g);
+    eyebrow.textContent = st.num + " / " + st.en;
+    const ghost = svgEl("text", {class:"ghost", x:p.x+p.w-10, y:p.y+48, "text-anchor":"end"}, g);
+    ghost.textContent = st.num;
+    const title = svgEl("text", {class:"title", x:p.x+14, y:p.y+61}, g);
+    title.textContent = st.title;
+    const question = svgEl("text", {class:"question", x:p.x+14, y:p.y+86}, g);
+    question.textContent = st.question;
+    nodeEls.set(st.id, g);
+  }
+
+  function buildBranchNode(st, nd){
+    const p = nodePos.get(nd.id);
+    const g = svgEl("g", {
+      class:"node branch",
+      "data-id":nd.id,
+      "data-kind":"branch",
+      "data-stage":st.id,
+      tabindex:"0",
+      role:"button",
+      "aria-label":nd.label + "：" + nd.sub,
+      style:"--accent:" + st.color + ";--tint:" + st.tint
+    }, nodesG);
+    svgEl("rect", {class:"halo", x:p.x-3, y:p.y-3, width:p.w+6, height:p.h+6, rx:14}, g);
+    svgEl("rect", {class:"card", x:p.x, y:p.y, width:p.w, height:p.h, rx:12}, g);
+    svgEl("rect", {class:"accent-bar", x:p.x+1, y:p.y+13, width:3, height:p.h-26, rx:1.5}, g);
+    const label = svgEl("text", {class:"label", x:p.x+14, y:p.y+31}, g);
+    label.textContent = nd.label;
+    const sub = svgEl("text", {class:"sub", x:p.x+14, y:p.y+52}, g);
+    sub.textContent = nd.sub;
+    nodeEls.set(nd.id, g);
+  }
+
+  stages.forEach(st => {
+    buildHeroNode(st);
+    st.nodes.forEach(nd => buildBranchNode(st, nd));
+  });
+
+  // judgment boxes + labels
+  stages.forEach(st => {
+    const laneX = laneInfo.get(st.id).x;
+    const laneG = laneEls.get(st.id);
+    const x = laneX + JUDGE.dx, y = JUDGE.y;
+    const box = svgEl("g", {class:"judgment"}, laneG);
+    svgEl("rect", {x:x, y:y, width:JUDGE.w, height:JUDGE.h, rx:12, fill:"rgba(255,253,248,.72)", stroke:"rgba(27,42,35,.07)"}, box);
+    svgEl("rect", {x:x, y:y+13, width:3, height:JUDGE.h-26, rx:1.5, fill:st.color, opacity:".7"}, box);
+    const tag = svgEl("text", {class:"judge-tag", x:x+13, y:y+18, fill:st.color}, box);
+    tag.textContent = "研判";
+    const lines = st.judgment.split("\n");
+    const text = svgEl("text", {class:"judge-text", x:x+13, y:y+38}, box);
+    lines.forEach((line, i) => {
+      const tspan = svgEl("tspan", {x:x+13, dy:i === 0 ? "0" : "16"}, text);
+      tspan.textContent = line;
+    });
+  });
+
+  function buildEdgeLabel(e){
+    const st = stageById(e.markerStage);
+    const isSpine = e.type === "spine";
+    const fs = isSpine ? 10.3 : 9.6;
+    const h = isSpine ? 20 : 19;
+    const w = textUnits(e.rel) * fs + 14;
+    const g = svgEl("g", {
+      class:"edge-label" + (isSpine ? " spine-label" : ""),
+      "data-edge":e.id,
+      style:"--accent:" + st.color + ";--tint:" + st.tint
+    }, labelsG);
+    svgEl("rect", {x:e.geom.x - w/2, y:e.geom.y - h/2, width:w, height:h, rx:h/2}, g);
+    const text = svgEl("text", {x:e.geom.x, y:e.geom.y + (isSpine ? 3.4 : 3.1), "text-anchor":"middle"}, g);
+    text.textContent = e.rel;
+    e.labelEl = g;
+    labelEls.push(g);
+  }
+  allEdges.forEach(buildEdgeLabel);
+
+  // node interactions
+  nodeEls.forEach((g, id) => {
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      if (nodeMap.get(id).isHero) selectStage(id);
+      else selectNode(id);
+    });
+    g.addEventListener("keydown", ev => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        if (nodeMap.get(id).isHero) selectStage(id);
+        else selectNode(id);
+      }
+    });
+    g.addEventListener("mouseenter", () => {
+      state.hoverId = id;
+      refreshGraph();
+    });
+    g.addEventListener("mouseleave", () => {
+      if (state.hoverId === id) {
+        state.hoverId = null;
+        refreshGraph();
+      }
+    });
+    g.addEventListener("focus", () => {
+      state.hoverId = id;
+      refreshGraph();
+    });
+    g.addEventListener("blur", () => {
+      if (state.hoverId === id) {
+        state.hoverId = null;
+        refreshGraph();
+      }
+    });
+  });
+
+  svg.addEventListener("click", ev => {
+    if (!ev.target.closest) return;
+    if (ev.target.closest(".node")) return;
+    const lane = ev.target.closest(".lane");
+    if (lane) {
+      selectStage(lane.dataset.stage);
+      return;
+    }
+    if (state.mode !== "overview") selectOverview();
+  });
+
+  /* ======================== 状态与交互 ======================== */
+
+  const state = {
+    mode:"overview",
+    stageId:null,
+    nodeId:null,
+    hoverId:null,
+    labelsOn:true
+  };
+
+  const pathStrip = document.getElementById("pathStrip");
+  const labelsBtn = document.getElementById("toggleLabels");
+  const resetBtn = document.getElementById("resetView");
+  const aside = document.getElementById("aside");
+
+  // path strip
+  const epilogueCta =
+    '<span class="ps-divider"></span>' +
+    '<a class="epilogue-cta" href="epilogue.html" title="打开独立尾章页：新时代意义 × 青年启示">' +
+      '<span class="ec-copy"><span class="ec-title">尾章 · 时代回响</span><span class="ec-sub">新时代意义 × 青年启示</span></span>' +
+      '<span class="ec-arrow">→</span>' +
+    '</a>';
+
+  pathStrip.innerHTML = '<span class="ps-label">分析路径</span>' + stages.map((st, i) => {
+    const arrow = i < stages.length - 1 ? '<span class="ps-arrow">→</span>' : '';
+    return '<button class="path-step" type="button" data-stage="' + st.id + '" style="--accent:' + st.color + ';--tint:' + st.tint + '">' +
+      '<span class="pdot"></span><span class="pnum">' + st.num + '</span><span>' + st.role + '</span></button>' + arrow;
+  }).join("") + epilogueCta;
+
+  pathStrip.addEventListener("click", ev => {
+    const btn = ev.target.closest(".path-step");
+    if (!btn) return;
+    if (btn.dataset.tail) selectTail(btn.dataset.tail);
+    else if (btn.dataset.stage) selectStage(btn.dataset.stage);
+  });
+
+  labelsBtn.addEventListener("click", () => {
+    state.labelsOn = !state.labelsOn;
+    updateLabelsButton();
+    refreshGraph();
+  });
+
+  resetBtn.addEventListener("click", selectOverview);
+
+  function updateLabelsButton(){
+    labelsBtn.classList.toggle("on", state.labelsOn);
+    labelsBtn.setAttribute("aria-pressed", String(state.labelsOn));
+  }
+
+  function refreshPathStrip(){
+    pathStrip.querySelectorAll(".path-step").forEach(btn => {
+      let active = false;
+      if (btn.dataset.stage) {
+        active = (state.mode === "stage" || state.mode === "node") && btn.dataset.stage === state.stageId;
+      } else if (btn.dataset.tail) {
+        active = state.mode === btn.dataset.tail;
+      }
+      btn.classList.toggle("active", active);
+    });
+  }
+
+  function selectOverview(){
+    state.mode = "overview";
+    state.stageId = null;
+    state.nodeId = null;
+    state.hoverId = null;
+    sync();
+  }
+
+  function selectStage(id){
+    if (!stageById(id)) return;
+    state.mode = "stage";
+    state.stageId = id;
+    state.nodeId = null;
+    state.hoverId = null;
+    sync();
+  }
+
+  function selectNode(id){
+    const nd = nodeMap.get(id);
+    if (!nd || nd.isHero) return;
+    state.mode = "node";
+    state.stageId = nd.stageId;
+    state.nodeId = id;
+    state.hoverId = null;
+    sync();
+  }
+
+  function selectTail(kind){
+    if (kind !== "meaning" && kind !== "youth") return;
+    state.mode = kind;
+    state.stageId = null;
+    state.nodeId = null;
+    state.hoverId = null;
+    sync();
+  }
+
+  function goStage(delta){
+    const currentId = state.stageId || stages[0].id;
+    const idx = stages.findIndex(s => s.id === currentId);
+    const next = stages[Math.min(stages.length - 1, Math.max(0, idx + delta))];
+    if (next) selectStage(next.id);
+  }
+
+  function sync(){
+    refreshGraph();
+    refreshPathStrip();
+    renderAside();
+    updateLabelsButton();
+  }
+
+  function refreshGraph(){
+    const hoverInfo = state.hoverId ? nodeMap.get(state.hoverId) : null;
+    const focusNodeId = (hoverInfo && !hoverInfo.isHero) ? state.hoverId : (state.mode === "node" ? state.nodeId : null);
+    const focusStageId = focusNodeId
+      ? nodeMap.get(focusNodeId).stageId
+      : ((state.mode === "stage" || state.mode === "node") ? state.stageId : null);
+
+    const activeNodeIds = new Set();
+    const activeEdgeIds = new Set();
+
+    if (focusNodeId) {
+      activeNodeIds.add(focusNodeId);
+      activeNodeIds.add(nodeMap.get(focusNodeId).stageId);
+      allEdges.forEach(e => {
+        if (e.source === focusNodeId || e.target === focusNodeId) {
+          activeEdgeIds.add(e.id);
+          activeNodeIds.add(e.source);
+          activeNodeIds.add(e.target);
+        }
+      });
+    } else if (state.mode === "stage") {
+      const st = stageById(state.stageId);
+      activeNodeIds.add(st.id);
+      st.nodes.forEach(nd => activeNodeIds.add(nd.id));
+      allEdges.forEach(e => {
+        const sStage = stageOf(e.source);
+        const tStage = stageOf(e.target);
+        if (sStage === st.id || tStage === st.id) {
+          activeEdgeIds.add(e.id);
+          activeNodeIds.add(e.source);
+          activeNodeIds.add(e.target);
+        }
+      });
+    }
+
+    const hasFocus = !!focusNodeId || state.mode === "stage";
+
+    laneEls.forEach((lane, id) => {
+      lane.classList.toggle("selected", !!focusStageId && id === focusStageId);
+      lane.classList.toggle("dim", !!focusStageId && id !== focusStageId);
+    });
+
+    nodeEls.forEach((g, id) => {
+      const info = nodeMap.get(id);
+      g.classList.toggle("dim", hasFocus && !activeNodeIds.has(id));
+      g.classList.toggle("selected", state.mode === "node" && id === state.nodeId);
+      g.classList.toggle("hover", id === state.hoverId);
+      g.classList.toggle("stage-focus", info.isHero && !!focusStageId && id === focusStageId);
+    });
+
+    allEdges.forEach(e => {
+      const active = activeEdgeIds.has(e.id);
+      e.el.classList.toggle("hi", active);
+      e.el.classList.toggle("dim", hasFocus && !active);
+      e.el.setAttribute("marker-end", "url(#arrow-" + (active ? e.markerStage : "neutral") + ")");
+
+      const isSpine = e.type === "spine";
+      const show = isSpine || active || (!hasFocus && state.labelsOn);
+      e.labelEl.classList.toggle("show", show);
+      e.labelEl.classList.toggle("hi", active);
+    });
+  }
+
+  /* ======================== 右侧解读 ======================== */
+
+  function navHtml(st){
+    const prevDisabled = st.index === 0;
+    const nextDisabled = st.index === stages.length - 1;
+    return '<div class="progress">' +
+      '<button class="nav-arrow" type="button" data-action="prev" aria-label="上一阶段"' + (prevDisabled ? " disabled" : "") + '>‹</button>' +
+      '<span class="pg-text">' + st.num + ' / ' + String(stages.length).padStart(2, "0") + '</span>' +
+      '<button class="nav-arrow" type="button" data-action="next" aria-label="下一阶段"' + (nextDisabled ? " disabled" : "") + '>›</button>' +
+      '</div>';
+  }
+
+  function renderOverview(){
+    return '<div class="aside-inner">' +
+      '<div class="aside-kicker"><span class="kdash" style="background:var(--red)"></span>ANALYSIS / 案例解读</div>' +
+      '<h2 class="aside-title">核心命题</h2>' +
+      '<p class="lead">' + esc(OVERVIEW.lead) + '</p>' +
+      '<p class="aside-sublead">' + esc(OVERVIEW.sublead) + '</p>' +
+      '<div class="a-quote">' +
+        '<div class="quote-row"><b>换道 ≠ 弯道</b><span>不是同一赛道上的机会主义，而是改变技术轨道与竞争维度。</span></div>' +
+        '<div class="quote-row"><b>超车 ≠ 终点</b><span>不是一次性的排名变化，而是体系能力的持续兑现。</span></div>' +
+      '</div>' +
+      '<div class="section-label">解释框架 / FRAMEWORK</div>' +
+      '<div class="pillars">' +
+        OVERVIEW.pillars.map(p =>
+          '<div class="pillar" style="--accent:' + p.accent + '">' +
+            '<span class="n">' + p.n + '</span>' +
+            '<div><b>' + esc(p.title) + '</b><small>' + p.en + '</small><p>' + esc(p.text) + '</p></div>' +
+          '</div>').join("") +
+      '</div>' +
+      '<div class="aside-hint">点击阶段或节点查看解读；也可<a class="inline-epilogue-link" href="epilogue.html">打开尾章 · 时代回响 →</a>，从产业案例延伸到新时代意义与青年启示。</div>' +
+      '<div class="aside-note">' + esc(OVERVIEW.note) + '</div>' +
+    '</div>';
+  }
+
+  function renderStage(st){
+    const epilogueLink = st.id === "s6"
+      ? '<a class="aside-epilogue-link" href="epilogue.html">' +
+          '<span class="ael-text">尾章 · 时代回响<small>新时代意义 × 青年启示</small></span>' +
+          '<span class="ael-arrow">→</span>' +
+        '</a>'
+      : "";
+    return '<div class="aside-inner" style="--accent:' + st.color + ';--tint:' + st.tint + '">' +
+      '<div class="aside-top">' +
+        '<button class="text-btn" type="button" data-action="overview">← 全图</button>' +
+        navHtml(st) +
+      '</div>' +
+      '<div class="aside-kicker" style="color:' + st.color + '"><span class="kdash"></span>STAGE ' + st.num + ' / ' + st.role + ' · ' + st.en + '</div>' +
+      '<h2 class="aside-title">' + esc(st.title) + '</h2>' +
+      '<div class="stage-question">' + esc(st.question) + '</div>' +
+      '<p class="lead">' + esc(st.summary) + '</p>' +
+      '<div class="section-label">分析要点 / ARGUMENT</div>' +
+      '<div class="stage-points">' +
+        st.points.map((p, i) =>
+          '<div class="point"><span class="pi">0' + (i+1) + '</span>' +
+          '<div><b>' + esc(p.title) + '</b><p>' + esc(p.text) + '</p></div></div>').join("") +
+      '</div>' +
+      '<div class="tension"><div class="tl">但书 / REFLECTION</div><p>' + esc(st.tension) + '</p></div>' +
+      epilogueLink +
+      '<div class="aside-note">点击图中节点，查看概念解释与跨层关系。</div>' +
+    '</div>';
+  }
+
+  function renderNode(id){
+    const nd = nodeMap.get(id);
+    if (!nd) return renderOverview();
+    const st = stageById(nd.stageId);
+    const branch = st.nodes.find(n => n.id === id);
+    const rels = allEdges.filter(e => e.source === id || e.target === id);
+    const rows = rels.map(e => {
+      const outgoing = e.source === id;
+      const otherId = outgoing ? e.target : e.source;
+      const other = nodeMap.get(otherId);
+      const otherSt = stageById(other.stageId);
+      return '<button class="rel-row" type="button" data-action="node" data-node="' + otherId + '">' +
+        '<span class="dir">' + (outgoing ? "→" : "←") + '</span>' +
+        '<span class="rel">' + esc(e.rel) + '</span>' +
+        '<span class="other">' + esc(other.label) + '<small>' + otherSt.num + ' ' + esc(otherSt.title) + '</small></span>' +
+      '</button>';
+    }).join("");
+
+    return '<div class="aside-inner" style="--accent:' + st.color + ';--tint:' + st.tint + '">' +
+      '<div class="aside-top">' +
+        '<button class="text-btn" type="button" data-action="stage" data-stage="' + st.id + '">← ' + st.num + ' ' + esc(st.title) + '</button>' +
+        navHtml(st) +
+      '</div>' +
+      '<div class="aside-kicker" style="color:' + st.color + '"><span class="kdash"></span>STAGE ' + st.num + ' / ' + st.role + ' · ' + st.en + '</div>' +
+      '<div class="node-chiprow"><span class="type-chip">' + esc(st.kind) + '</span><span class="node-stage">' + st.num + ' / ' + esc(st.title) + '</span></div>' +
+      '<h2 class="aside-title">' + esc(nd.label) + '</h2>' +
+      '<div class="node-sub">' + esc(nd.sub) + '</div>' +
+      '<p class="lead">' + esc(branch ? branch.detail : nd.sub) + '</p>' +
+      '<div class="section-label">关系网络 / RELATIONS</div>' +
+      '<div class="rel-list">' +
+        '<button class="rel-row" type="button" data-action="stage" data-stage="' + st.id + '">' +
+          '<span class="dir">◆</span><span class="rel">所属</span>' +
+          '<span class="other">' + esc(st.title) + '<small>' + st.role + '</small></span>' +
+        '</button>' +
+        rows +
+      '</div>' +
+      (rels.length ? "" : '<div class="rel-empty">该节点是阶段论证的支撑概念，主要通过所属阶段参与主线。</div>') +
+      '<div class="aside-note">箭头为关系方向：→ 本节点影响的对象；← 影响本节点的对象。点击可跳转。</div>' +
+    '</div>';
+  }
+
+  function renderEpilogue(ep){
+    const items = ep.items.map(it => {
+      const isYouth = ep.id === "youth";
+      return '<div class="value-item' + (isYouth ? " key" : "") + '">' +
+        '<span class="vbadge">' + esc(isYouth ? it.k : it.n) + '</span>' +
+        '<div class="vbody"><b>' + esc(it.title) + '</b><p>' + esc(it.text) + '</p></div>' +
+      '</div>';
+    }).join("");
+
+    return '<div class="aside-inner" style="--accent:#b23a2f;--tint:#f7e9e3">' +
+      '<div class="aside-top">' +
+        '<button class="text-btn" type="button" data-action="overview">← 全图</button>' +
+        '<div class="tail-tabs">' +
+          '<button class="tail-tab' + (state.mode === "meaning" ? " active" : "") + '" type="button" data-action="meaning">新时代意义</button>' +
+          '<button class="tail-tab' + (state.mode === "youth" ? " active" : "") + '" type="button" data-action="youth">青年启示</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="aside-kicker" style="color:#b23a2f"><span class="kdash"></span>' + esc(ep.kicker) + '</div>' +
+      '<h2 class="aside-title">' + esc(ep.title) + '</h2>' +
+      '<div class="stage-question">' + esc(ep.question) + '</div>' +
+      '<p class="lead">' + esc(ep.lead) + '</p>' +
+      '<div class="section-label">' + esc(ep.section) + '</div>' +
+      '<div class="value-list">' + items + '</div>' +
+      '<div class="epilogue-quote"><div class="eq-label">结语 / CODA</div><p>' + esc(ep.quote) + '</p></div>' +
+      '<div class="aside-note">' + esc(ep.note) + '</div>' +
+    '</div>';
+  }
+
+  function renderAside(){
+    if (state.mode === "overview") aside.innerHTML = renderOverview();
+    else if (state.mode === "stage") aside.innerHTML = renderStage(stageById(state.stageId));
+    else if (state.mode === "node") aside.innerHTML = renderNode(state.nodeId);
+    else if (state.mode === "meaning") aside.innerHTML = renderEpilogue(EPILOGUE.meaning);
+    else if (state.mode === "youth") aside.innerHTML = renderEpilogue(EPILOGUE.youth);
+    else aside.innerHTML = renderOverview();
+    aside.scrollTop = 0;
+  }
+
+  aside.addEventListener("click", ev => {
+    const btn = ev.target.closest("[data-action]");
+    if (!btn) return;
+    const action = btn.dataset.action;
+    if (action === "overview") selectOverview();
+    else if (action === "stage") selectStage(btn.dataset.stage);
+    else if (action === "node") selectNode(btn.dataset.node);
+    else if (action === "meaning" || action === "youth") selectTail(action);
+    else if (action === "prev") goStage(-1);
+    else if (action === "next") goStage(1);
+  });
+
+  document.addEventListener("keydown", ev => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    const tag = (ev.target && ev.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
+    if (ev.key === "Escape" && state.mode !== "overview") {
+      ev.preventDefault();
+      selectOverview();
+    } else if (ev.key === "ArrowLeft" || ev.key === "ArrowRight") {
+      if (state.mode === "stage" || state.mode === "node") {
+        ev.preventDefault();
+        goStage(ev.key === "ArrowRight" ? 1 : -1);
+      } else if (state.mode === "meaning" && ev.key === "ArrowRight") {
+        ev.preventDefault();
+        selectTail("youth");
+      } else if (state.mode === "youth" && ev.key === "ArrowLeft") {
+        ev.preventDefault();
+        selectTail("meaning");
+      }
+    }
+  });
+
+  /* ======================== 初始化 ======================== */
+
+  updateLabelsButton();
+
+  const params = new URLSearchParams(location.search);
+  if (params.get("labels") === "0") state.labelsOn = false;
+  updateLabelsButton();
+  if (params.get("tail") === "meaning" || params.get("tail") === "youth") {
+    selectTail(params.get("tail"));
+  } else if (params.get("stage") && stageById(params.get("stage"))) {
+    selectStage(params.get("stage"));
+  } else if (params.get("node") && nodeMap.get(params.get("node")) && !nodeMap.get(params.get("node")).isHero) {
+    selectNode(params.get("node"));
+  } else {
+    selectOverview();
+  }
+})();
+</script>
+</body>
+</html>
